@@ -1,13 +1,15 @@
 Let's Encrypt Add-on 자동화
 
-`- alias: "System - Let's Encrypt Renewal"
+```
+- alias: "System - Let's Encrypt Renewal"
   trigger:
     platform: time
     at: '01:25:00'
   action:
     - service: hassio.addon_restart
       data:
-        addon: core_letsencrypt`
+        addon: core_letsencrypt
+```
 
 https://community.home-assistant.io/t/lets-encrypt-add-on-how-to-get-automatic-renewal/171236/3
 
